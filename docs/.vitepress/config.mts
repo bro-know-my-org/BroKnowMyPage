@@ -71,6 +71,13 @@ export default defineConfig({
           items: [
             { text: '用 agy / dsh 给 Codex 跑腿', link: '/blog/tools/codex-readonly-delegation' },
             { text: 'Codex 小模型子代理', link: '/blog/tools/codex-quick-explorer' },
+            { text: 'T3 Code 跨 Provider 协作', items: [
+              { text: '总览与阅读路线', link: '/blog/tools/t3-code' },
+              { text: '安装与接入', link: '/blog/tools/t3-code-setup' },
+              { text: '第一次委派', link: '/blog/tools/t3-code-delegate' },
+              { text: '自动分工', link: '/blog/tools/t3-code-rules' },
+              { text: '自动并行委派', link: '/blog/tools/t3-code-parallel' },
+            ] },
           ],
         },
         {
